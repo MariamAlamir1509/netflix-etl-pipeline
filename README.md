@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎬 Netflix Data Engineering Pipeline
 
 A production-grade **ETL (Extract → Transform → Load)** pipeline built with **Apache Spark**, **Hadoop HDFS**, **Apache Airflow**, and **Snowflake**. The pipeline ingests Netflix catalog data, simulates real-time streaming, processes it through a Bronze → Gold data lakehouse architecture, and loads a **Star Schema** into Snowflake for analytics.
@@ -219,3 +220,7 @@ ORDER BY f.imdb_score DESC;
 ## 📄 License
 
 This project is licensed under the MIT License.
+=======
+# netflix-etl-pipeline
+Netflix data engineering ETL pipeline using Spark, Hadoop, Airflow &amp; Snowflake
+>>>>>>> 28ce224b3a64c8d4f2a14085234cd27485094a9d
